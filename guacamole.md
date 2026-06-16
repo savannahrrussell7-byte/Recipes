@@ -1,6 +1,6 @@
 #Guacamole 
 ##Ingredients 
 *avocadeo 
-*lemon
+*lime
 *salt
 ##Instructions 
